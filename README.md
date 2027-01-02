@@ -16,3 +16,7 @@ I am a Computer Science Engineering student.
 
 I am learning, building, and improving my
 software development skills.
+## Coding Profiles
+
+- LeetCode: [My LeetCode Profile](https://leetcode.com/u/sushma-l)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/sushma-261850442)
